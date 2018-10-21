@@ -4,7 +4,7 @@ This wiki covers detailed information about Quick Save and how to use it. The pl
 
 ## Gettings Started
 
-1. [Home]()
+1. [Home](https://github.com/ClaytonIndustries/QuickSave/wiki)
 
 ## Questions & Issues
 
