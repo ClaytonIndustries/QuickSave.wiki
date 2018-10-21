@@ -1,0 +1,19 @@
+## SecurityMode
+
+> AES is a secure encryption method, but this comes at the cost of speed
+
+> Base64 is not a secure encryption method, it simply makes the file not human readable
+
+The security mode used to encrypt / decrypt files - can be one of aes, base64 or none
+
+``` C#
+quickSaveSettings.SecurityMode;
+```
+
+## Password
+
+If aes is selected as the security mode, specify a password to use as the encryption key
+
+``` C#
+quickSaveSettings.Password;
+```
