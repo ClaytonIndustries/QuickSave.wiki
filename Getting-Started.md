@@ -10,6 +10,11 @@ Roots are the top level grouping for a collection of data and are equivalent to 
 
 Keys identify data that is stored under a root, a root can contain many keys
 
+- MyRoot
+  - Key1
+  - Key2
+  - Key3
+
 ## Supported Types
 
 > Unity Engine types must be top level, i.e they cannot be nested inside other objects
