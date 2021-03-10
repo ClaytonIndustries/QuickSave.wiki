@@ -19,7 +19,7 @@ This can be visualised as follows
 
 ## Supported Types
 
-> Unity Engine types must be top level, i.e they cannot be nested inside other objects
+> Unity Engine types must be top level, i.e they cannot be nested inside other objects. 
 > Types must have a parameterless public constructor in order to be deserialised
 
 Primatives and custom objects are supported as long as they have public properties that can be serialised. The following Unity Engine types are supported
