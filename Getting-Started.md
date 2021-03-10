@@ -10,7 +10,9 @@ Roots are the top level grouping for a collection of data and are equivalent to 
 
 Keys identify data that is stored under a root, a root can contain many keys
 
-- MyRoot
+This can be visualised as follows
+
+- Root1
   - Key1
   - Key2
   - Key3
