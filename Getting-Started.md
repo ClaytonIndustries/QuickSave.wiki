@@ -40,7 +40,7 @@ Primatives and custom objects are supported as long as they have public properti
 
 > Once a root is encrypted all subsequent reads / writes must specify the encryption method used and the password if applicable
 
-Encryption is applied to the whole file rather than individual keys
+Encryption is applied to the whole root rather than individual keys
 
 ##  Save Location
 
