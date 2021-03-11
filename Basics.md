@@ -19,6 +19,7 @@ QuickSaveWriter.Create("Player")
 ### Use QuickSaveRoot to serialise a single object to a root
 
 ``` C#
+// Use this if you have a single complex object representing your state
 QuickSaveRoot.Save("RootName", anObject);
 ```
 
