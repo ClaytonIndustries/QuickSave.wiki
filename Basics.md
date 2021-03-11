@@ -5,11 +5,13 @@ There are a few different ways of writing files depending on the scenario
 ### Use QuickSaveWriter to write one or more items to a root under different keys
 
 ``` C#
-QuickSaveWriter.Create("RootName")
-               .Write("Key1", item1)
-               .Write("Key2", item2)
-               .Write("Key3", item3)
-               .Write("Key4", item4)
+// Root / key names can be any identifier you like. They can also be simple primitives as in this example or complex objects
+// Call commit as the last action to persist the changes to file
+QuickSaveWriter.Create("Player")
+               .Write("Points", 1600)
+               .Write("Coins", 56)
+               .Write("Lives", 5)
+               .Write("Name", "John Doe")
                .Commit();
 ```
 
