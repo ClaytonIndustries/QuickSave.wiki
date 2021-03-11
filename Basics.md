@@ -26,6 +26,7 @@ QuickSaveRoot.Save("RootName", anObject);
 ### Use QuickSaveRaw to write files that are plain text or contain binary content such as images
 
 ``` C#
+// These can be used to write any arbitrary data to file, note that unlike the above you must specify a file extension here
 QuickSaveRaw.SaveString("File.txt", aString);
 QuickSaveRaw.SaveBytes("File.png", aByteArray);
 ```
