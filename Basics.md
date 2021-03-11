@@ -1,30 +1,3 @@
-## Reading
-
-There are a few different ways of reading files depending on the scenario
-
-### Use QuickSaveRaw to read files that are plain text or contain binary content such as images
-
-``` C#
-QuickSaveRaw.LoadString("File.txt");
-QuickSaveRaw.LoadBytes("File.png");
-```
-
-### Use QuickSaveRoot to deserialise a root that was previously written by QuickSaveRoot.Save
-
-``` C#
-QuickSaveRoot.Load("RootName");
-```
-
-### Use QuickSaveReader to read one or more items from a root that was previously written by a QuickSaveWriter
-
-``` C#
-QuickSaveReader reader = QuickSaveReader.Create("RootName");
-var item1 = reader.Read<string>("Key1");
-var item2 = reader.Read<string>("Key2");
-var item3 = reader.Read<string>("Key3");
-var item4 = reader.Read<string>("Key4");
-```
-
 ## Writing
 
 There are a few different ways of writing files depending on the scenario
@@ -51,6 +24,33 @@ QuickSaveWriter.Create("RootName")
                .Write("Key3", item3)
                .Write("Key4", item4)
                .Commit();
+```
+
+## Reading
+
+There are a few different ways of reading files depending on the scenario
+
+### Use QuickSaveRaw to read files that are plain text or contain binary content such as images
+
+``` C#
+QuickSaveRaw.LoadString("File.txt");
+QuickSaveRaw.LoadBytes("File.png");
+```
+
+### Use QuickSaveRoot to deserialise a root that was previously written by QuickSaveRoot.Save
+
+``` C#
+QuickSaveRoot.Load("RootName");
+```
+
+### Use QuickSaveReader to read one or more items from a root that was previously written by a QuickSaveWriter
+
+``` C#
+QuickSaveReader reader = QuickSaveReader.Create("RootName");
+var item1 = reader.Read<string>("Key1");
+var item2 = reader.Read<string>("Key2");
+var item3 = reader.Read<string>("Key3");
+var item4 = reader.Read<string>("Key4");
 ```
 
 ## Encryption
