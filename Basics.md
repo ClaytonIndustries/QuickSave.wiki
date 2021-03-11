@@ -5,7 +5,8 @@ There are a few different ways of writing files depending on the scenario
 ### Use QuickSaveWriter to write one or more items to a root under different keys
 
 ``` C#
-// Root / key names can be any identifier you like. They can also be simple primitives as in this example or complex objects
+// Root / key names can be any identifier you like
+// Items saved under keys can be simple primitives as in this example or complex objects
 // Call commit as the last action to persist the changes to file
 QuickSaveWriter.Create("Player")
                .Write("Points", 1600)
