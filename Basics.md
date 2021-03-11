@@ -19,7 +19,7 @@ QuickSaveWriter.Create("Player")
 ### Use QuickSaveRoot to serialise a single object to a root
 
 ``` C#
-// Use this if you have a single complex object representing your state
+// Use this if you have a single complex object that you want to save
 QuickSaveRoot.Save("RootName", anObject);
 ```
 
@@ -38,11 +38,12 @@ There are a few different ways of reading files depending on the scenario
 ### Use QuickSaveReader to read one or more items from a root that was previously written by a QuickSaveWriter
 
 ``` C#
-QuickSaveReader reader = QuickSaveReader.Create("RootName");
-var item1 = reader.Read<string>("Key1");
-var item2 = reader.Read<string>("Key2");
-var item3 = reader.Read<string>("Key3");
-var item4 = reader.Read<string>("Key4");
+// Here we read the data we saved in the section above
+QuickSaveReader reader = QuickSaveReader.Create("Player");
+var points = reader.Read<int>("Points");
+var coins = reader.Read<int>("Coins");
+var lives = reader.Read<int>("Lives");
+var name = reader.Read<string>("Name");
 ```
 
 ### Use QuickSaveRoot to deserialise a root that was previously written by QuickSaveRoot.Save
