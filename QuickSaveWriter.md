@@ -41,7 +41,7 @@ quickSaveWriter.Exists("KeyName");
 
 ## GetAllKeys
 
-Gets the names of all the keys
+Gets the names of all the keys under this root
 
 ``` C#
 quickSaveWriter.GetAllKeys();
