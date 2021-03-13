@@ -19,6 +19,7 @@ Reads an object under the specified key
 
 ``` C#
 quickSaveReader.Read<TypeToRead>("KeyName");
+// Or
 quickSaveReader.Read<TypeToRead>("KeyName", (r) => { var objectToRead = r; });
 ```
 
