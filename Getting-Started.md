@@ -1,3 +1,5 @@
+> QuickSave is built on the concept of roots and keys
+
 ## Roots
 
 > Roots map to filenames and hence must not contain characters that are not allowed in filenames
