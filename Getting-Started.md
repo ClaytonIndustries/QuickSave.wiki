@@ -39,9 +39,15 @@ Primitives and custom objects are supported as long as they have public properti
 
 ## Encryption
 
-> Once a root is encrypted all subsequent reads / writes must specify the encryption method used and the password if applicable
+> Once a root has been encrypted all subsequent reads / writes must specify the same encryption method and password if applicable
 
 Encryption is applied to the whole root rather than individual keys
+
+## Compression
+
+> Once a root has been compressed all subsequent reads / writes must specify the same compression method
+
+Compression is applied to the whole root rather than individual keys
 
 ##  Save Location
 
