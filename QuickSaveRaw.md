@@ -1,3 +1,5 @@
+**QuickSaveRaw is a static class for reading / writing arbitrary data to / from files.**
+
 ## SaveString
 
 > The file is overwritten if it exists
