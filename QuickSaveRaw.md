@@ -1,4 +1,4 @@
-**QuickSaveRaw is a static class for reading / writing arbitrary data to / from files.**
+> QuickSaveRaw is a static class for reading / writing arbitrary data to / from files
 
 ## SaveString
 
