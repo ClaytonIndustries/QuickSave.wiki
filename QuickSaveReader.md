@@ -46,16 +46,3 @@ Gets the names of all the keys under this root
 ``` C#
 quickSaveReader.GetAllKeys();
 ```
-
-## TryLoad
-
-> Static - you do not need to create an instance to call this
-
-> This method is only intended for one off loads as it opens and closed the underlying file each time - if you need to load multiple values from the same root consider using a QuickSaveReader instead
-
-Attempts to load an object from a root under the specified key, data can be decrypted by specifying a QuickSaveSettings object. Returns a boolean value indicating whether the load was successful
-
-``` C#
-QuickSaveReader.TryLoad<TypeToLoad>("RootName", "KeyName", out objectToLoad);
-QuickSaveReader.TryLoad<TypeToLoad>("RootName", "KeyName", settings, out objectToLoad);
-```
