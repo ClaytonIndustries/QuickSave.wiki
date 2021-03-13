@@ -2,7 +2,7 @@
 
 > The specified root is immediately opened, loaded and then cached. If the root is written to after Create has been called you'll need to create a new QuickSaveReader to see the changes
 
-> A QuickSaveException is raised if the root fails to open or load
+> A QuickSaveException is raised if the root fails to open
 
 Creates a new QuickSaveReader, data can be decrypted by specifying a QuickSaveSettings object
 
