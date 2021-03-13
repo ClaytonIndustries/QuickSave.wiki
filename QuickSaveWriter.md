@@ -62,16 +62,3 @@ Attempts to commit the changes to file, returns a boolean value indicating wheth
 ``` C#
 quickSaveWriter.TryCommit();
 ```
-
-## TrySave
-
-> Static - you do not need to create an instance to call this
-
-> This method is only intended for one off saves as it opens and closed the underlying file each time - if you need to save multiple values to the same root consider using a QuickSaveWriter instead
-
-Attempts to save an object to a root under the specified key, data can be encrypted by specifying a QuickSaveSettings object. Returns a boolean value indicating whether the save was successful
-
-``` C#
-QuickSaveWriter.TrySave<TypeToSave>("RootName", "KeyName", objectToSave);
-QuickSaveWriter.TrySave<TypeToSave>("RootName", "KeyName", objectToSave, settings);
-```
