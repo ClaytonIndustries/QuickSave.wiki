@@ -16,13 +16,6 @@ QuickSaveWriter.Create("Player")
                .Commit();
 ```
 
-### Use QuickSaveRoot to serialise a single object to a root
-
-``` C#
-// Use this if you have a single complex object that you want to save
-QuickSaveRoot.Save("RootName", anObject);
-```
-
 ### Use QuickSaveRaw to write files that are plain text or contain binary content such as images
 
 ``` C#
@@ -44,12 +37,6 @@ var points = reader.Read<int>("Points");
 var coins = reader.Read<int>("Coins");
 var lives = reader.Read<int>("Lives");
 var name = reader.Read<string>("Name");
-```
-
-### Use QuickSaveRoot to deserialise a root that was previously written by QuickSaveRoot.Save
-
-``` C#
-QuickSaveRoot.Load("RootName");
 ```
 
 ### Use QuickSaveRaw to read files that are plain text or contain binary content such as images
