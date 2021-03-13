@@ -23,6 +23,8 @@ quickSaveWriter.Write<TypeToWrite>("KeyName", objectToWrite);
 
 ## Delete
 
+> Deletes are not saved to the underlying file until Commit is called
+
 Deletes the specified key if it exists
 
 ``` C#
