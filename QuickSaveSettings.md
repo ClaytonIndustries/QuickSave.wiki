@@ -1,4 +1,4 @@
-Defines the settings for a QuickSaveReader or QuickSaveWriter
+Defines the settings for a [QuickSaveReader](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveReader) or [QuickSaveWriter](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveWriter)
 
 ``` C#
 var settings = new QuickSaveSettings();
