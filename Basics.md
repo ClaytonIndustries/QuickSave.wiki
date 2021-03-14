@@ -1,3 +1,9 @@
+Add a namespace reference
+
+``` C#
+using CI.QuickSave;
+```
+
 ## Writing
 
 There are a few different ways of writing files depending on the scenario
