@@ -24,7 +24,7 @@ writer.Write("Points", 1600)
       .Commit();
 ```
 
-### Use QuickSaveRaw to write files that are contain text or binary content such as images
+### Use QuickSaveRaw to write files that contain text or binary content such as images
 
 ``` C#
 // These can be used to write any arbitrary data to file, note that unlike the above you must specify a file extension here
