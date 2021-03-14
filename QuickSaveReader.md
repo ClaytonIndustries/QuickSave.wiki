@@ -32,6 +32,14 @@ Attempts to read an object under the specified key, returns a boolean value indi
 quickSaveReader.TryRead<TypeToRead>("KeyName", out objectToRead);
 ```
 
+## Reload
+
+Reloads data from the root - call this if the root has been written to after the reader was created
+
+``` C#
+quickSaveReader.Reload();
+```
+
 ## Exists
 
 Determines if the specified key exists
