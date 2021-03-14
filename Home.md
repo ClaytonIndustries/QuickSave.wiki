@@ -1,6 +1,6 @@
 # Welcome to the Quick Save wiki
 
-This wiki covers detailed information about Quick Save and how to use it. The plugin is compatible with most platforms except WebGL
+This wiki covers detailed information about Quick Save and how to use it. The plugin is compatible with most platforms except WebGL and supports both IL2CPP and Mono
 
 <p>&#9733; us for easy access!</p>
 
