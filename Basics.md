@@ -67,7 +67,7 @@ QuickSaveRaw.LoadBytes("File.png");
 
 ## Encryption / Compression
 
-We can encrypt and or compress the data that gets saved by creating a QuickSaveWriter with the correct settings. Both must be enabled the first time you create the root
+We can encrypt and or compress the data that gets saved by creating a QuickSaveWriter with the correct settings. If you wish to use either they must be set the first time you create the root
 
 ``` C#
 var writer = QuickSaveWriter.Create("Player", new QuickSaveSettings()
