@@ -78,11 +78,13 @@ var writer = QuickSaveWriter.Create("Player", new QuickSaveSettings()
 });
 ```
 
-When the data gets read back you must specify the same settings
+When the data gets read back in you must specify the same settings
 
+``` C#
 var writer = QuickSaveReader.Create("Player", new QuickSaveSettings()
 {
     SecurityMode = SecurityMode.Aes,
     Password = "Pasword123",
     CompressionMode = CompressionMode.Gzip
 });
+```
