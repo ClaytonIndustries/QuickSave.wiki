@@ -45,6 +45,17 @@ var points = reader.Read<int>("Points");
 var coins = reader.Read<int>("Coins");
 var lives = reader.Read<int>("Lives");
 var name = reader.Read<string>("Name");
+
+// It's also possible to chain reads by supplying a callback
+int points;
+int coins;
+int lives;
+string name;
+
+reader.Read<int>("Points", r => points = r)
+      .Read<int>("Coins", r => coins = r)
+      .Read<int>("Lives", r => lives = r)
+      .Read<string>("Name", r => name = r);
 ```
 
 ### Use QuickSaveRaw to read files that contain text or binary content such as images
