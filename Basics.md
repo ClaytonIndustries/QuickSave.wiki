@@ -64,3 +64,25 @@ reader.Read<int>("Points", r => points = r)
 QuickSaveRaw.LoadString("File.txt");
 QuickSaveRaw.LoadBytes("File.png");
 ```
+
+## Encryption / Compression
+
+We can encrypt and or compress the data that gets saved by creating a QuickSaveWriter with the correct settings
+
+``` C#
+var writer = QuickSaveWriter.Create("Player", new QuickSaveSettings()
+{
+    SecurityMode = SecurityMode.Aes,
+    Password = "Pasword123",
+    CompressionMode = CompressionMode.Gzip
+});
+```
+
+When the data gets read back you must specify the same settings
+
+var writer = QuickSaveReader.Create("Player", new QuickSaveSettings()
+{
+    SecurityMode = SecurityMode.Aes,
+    Password = "Pasword123",
+    CompressionMode = CompressionMode.Gzip
+});
