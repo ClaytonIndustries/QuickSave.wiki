@@ -51,4 +51,4 @@ Compression is applied to the whole root rather than individual keys
 
 ##  Save Location
 
-Files are saved by default into the location specified by [Application.PersistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html), however this can be changed
+Files are saved by default into the location specified by [Application.PersistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html), however this can be changed in [QuickSaveGlobalSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveGlobalSettings)
