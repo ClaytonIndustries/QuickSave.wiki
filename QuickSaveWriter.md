@@ -8,6 +8,7 @@ Creates a new QuickSaveWriter, data can be encrypted and or compressed by specif
 
 ``` C#
 QuickSaveWriter.Create("RootName");
+// Or
 QuickSaveWriter.Create("RootName", settings);
 ```
 
