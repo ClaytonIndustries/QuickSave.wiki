@@ -1,6 +1,6 @@
 ## Create
 
-> The specified root is immediately opened and cached. If the root is written to after Create has been called you'll need to create a new QuickSaveReader to see the changes
+> The specified root is immediately opened and cached. If the root is written to after Create has been called you'll need to call Reload to see the changes
 
 > A QuickSaveException is raised if the root fails to open
 
