@@ -8,6 +8,7 @@ Creates a new QuickSaveReader, data can be decrypted and or decompressed by spec
 
 ``` C#
 QuickSaveReader.Create("RootName");
+// Or
 QuickSaveReader.Create("RootName", settings);
 ```
 
