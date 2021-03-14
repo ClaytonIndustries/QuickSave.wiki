@@ -7,13 +7,21 @@ There are a few different ways of writing files depending on the scenario
 ``` C#
 // Root / key names can be any identifier you like
 // Items saved under keys can be simple primitives as in this example or complex objects
+// You can write as many or as few keys as you like
 // Call commit as the last action to persist the changes to file
-QuickSaveWriter.Create("Player")
-               .Write("Points", 1600)
-               .Write("Coins", 56)
-               .Write("Lives", 5)
-               .Write("Name", "John Doe")
-               .Commit();
+var writer = QuickSaveWriter.Create("Player");
+writer.Write("Points", 1600);
+writer.Write("Coins", 56);
+writer.Write("Lives", 5);
+writer..Write("Name", "John Doe");
+writer.Commit();
+
+// You can also chain writes and commits together for readability
+writer.Write("Points", 1600)
+      .Write("Coins", 56)
+      .Write("Lives", 5)
+      .Write("Name", "John Doe")
+      .Commit();
 ```
 
 ### Use QuickSaveRaw to write files that are contain text or binary content such as images
