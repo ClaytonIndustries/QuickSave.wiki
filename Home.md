@@ -13,6 +13,7 @@ This wiki covers detailed information about Quick Save and how to use it. The pl
 5. [QuickSaveReader](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveReader)
 6. [QuickSaveWriter](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveWriter)
 7. [QuickSaveSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveSettings)
+8. [QuickSaveGlobalSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveGlobalSettings)
 
 ## Questions & Issues
 
