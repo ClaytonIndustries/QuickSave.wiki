@@ -45,7 +45,3 @@ var name = reader.Read<string>("Name");
 QuickSaveRaw.LoadString("File.txt");
 QuickSaveRaw.LoadBytes("File.png");
 ```
-
-## Encryption
-
-Most save / load or read / write methods have an overload that enables you to specify a QuickSaveSettings object which indicates which type of encryption / decryption to use
