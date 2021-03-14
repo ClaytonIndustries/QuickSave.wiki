@@ -17,3 +17,11 @@ If aes is selected as the security mode, specify a password to use as the encryp
 ``` C#
 quickSaveSettings.Password;
 ```
+
+## Compression
+
+The compression mode used on the file - can be either gzip or none
+
+``` C#
+quickSaveSettings.CompressionMode;
+```
