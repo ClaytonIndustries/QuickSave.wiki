@@ -4,7 +4,7 @@
 
 > A QuickSaveException is raised if the root fails to open
 
-Creates a new QuickSaveReader, data can be decrypted by specifying a QuickSaveSettings object
+Creates a new QuickSaveReader, data can be decrypted and or decompressed by specifying a [QuickSaveSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveSettings) object
 
 ``` C#
 QuickSaveReader.Create("RootName");
