@@ -6,7 +6,7 @@
 
 > A QuickSaveException is raised if the save fails
 
-Saves a string directly to the specified file, data can be encrypted and or compressed by specifying a QuickSaveSettings object
+Saves a string directly to the specified file, data can be encrypted and or compressed by specifying a [QuickSaveSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveSettings) object
 
 ``` C#
 QuickSaveRaw.SaveString("Filename.txt", aString);
@@ -29,7 +29,7 @@ QuickSaveRaw.SaveBytes("Filename.txt", aByteArray);
 
 > A QuickSaveException is raised if the load fails
 
-Loads the content of the specified file into a string, data can be decrypted and or decompressed by specifying a QuickSaveSettings object
+Loads the content of the specified file into a string, data can be decrypted and or decompressed by specifying a [QuickSaveSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveSettings) object
 
 ``` C#
 QuickSaveRaw.LoadString("Filename.txt");
