@@ -1,4 +1,4 @@
-Add a namespace reference
+Add the namespace reference
 
 ``` C#
 using CI.QuickSave;
