@@ -28,7 +28,7 @@ QuickSaveRaw.SaveBytes("File.png", aByteArray);
 
 There are a few different ways of reading files depending on the scenario
 
-### Use QuickSaveReader to read one or more items from a root that was previously written by a QuickSaveWriter
+### Use QuickSaveReader to read one or more items from a root
 
 ``` C#
 // Here we read the data we saved in the section above
