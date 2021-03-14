@@ -39,7 +39,7 @@ var lives = reader.Read<int>("Lives");
 var name = reader.Read<string>("Name");
 ```
 
-### Use QuickSaveRaw to read files that are plain text or contain binary content such as images
+### Use QuickSaveRaw to read files that contain text or binary content such as images
 
 ``` C#
 QuickSaveRaw.LoadString("File.txt");
