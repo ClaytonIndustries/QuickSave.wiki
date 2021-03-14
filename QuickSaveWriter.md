@@ -1,10 +1,10 @@
 ## Create
 
-> The specified root is immediately opened, loaded and then cached. Do not create multiple QuickSaveWriter's on the same root as they'll overwrite each others changes
+> The specified root is immediately opened and cached. Do not create multiple QuickSaveWriter's on the same root as they'll overwrite each others changes
 
 > A QuickSaveException is raised if the root fails to open or load
 
-Creates a new QuickSaveWriter, data can be encrypted by specifying a QuickSaveSettings object
+Creates a new QuickSaveWriter, data can be encrypted and or compressed by specifying a [QuickSaveSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveSettings) object
 
 ``` C#
 QuickSaveWriter.Create("RootName");
