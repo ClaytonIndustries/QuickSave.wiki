@@ -1,3 +1,9 @@
+Defines the settings for a QuickSaveReader or QuickSaveWriter
+
+``` C#
+var settings = new QuickSaveSettings();
+```
+
 ## SecurityMode
 
 > AES is a secure encryption method, but this comes at the cost of speed
