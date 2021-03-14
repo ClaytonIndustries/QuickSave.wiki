@@ -40,7 +40,7 @@ There are a few different ways of reading files depending on the scenario
 
 ``` C#
 // Here we read the data we saved in the section above
-QuickSaveReader reader = QuickSaveReader.Create("Player");
+var reader = QuickSaveReader.Create("Player");
 var points = reader.Read<int>("Points");
 var coins = reader.Read<int>("Coins");
 var lives = reader.Read<int>("Lives");
