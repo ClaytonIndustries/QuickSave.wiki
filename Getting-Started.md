@@ -19,7 +19,7 @@ var writer = QuickSaveWriter.Create("Player");
 writer.Write("Points", 1600);
 writer.Write("Coins", 56);
 writer.Write("Lives", 5);
-writer..Write("Name", "John Doe");
+writer.Write("Name", "John Doe");
 writer.Commit();
 
 // You can also chain writes and commits together for readability
