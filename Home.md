@@ -4,8 +4,6 @@ This wiki covers detailed information about Quick Save and how to use it. The pl
 
 <p>&#9733; us for easy access!</p>
 
-> On newer versions of Unity (2021+) you may need to delete the QuickSave/Plugins folder if you see a conflict with json.net
-
 ## Getting Started
 
 1. [Home](https://github.com/ClaytonIndustries/QuickSave/wiki)
