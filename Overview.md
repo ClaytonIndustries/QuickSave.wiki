@@ -23,7 +23,7 @@ This can be visualised as follows
 
 > Types must have a parameterless public constructor in order to be deserialised
 
-Primitives and custom objects are supported as long as they have public properties that can be serialised. The following Unity Engine types are known to work, many others probably will as well but haven't been confirmed
+Primitives and custom objects are supported as long as they have public properties that can be serialised. The following Unity Engine types are known to work, many others probably will as well but haven't been confirmed. The plugin is easily extendable to add support for additional types.
 
 * Bounds
 * Color
