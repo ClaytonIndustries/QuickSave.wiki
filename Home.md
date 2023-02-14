@@ -6,14 +6,13 @@ This wiki covers detailed information about Quick Save and how to use it. The pl
 
 ## Getting Started
 
-1. [Home](https://github.com/ClaytonIndustries/QuickSave/wiki)
-2. [Overview](https://github.com/ClaytonIndustries/QuickSave/wiki/Overview)
-3. [Getting Started](https://github.com/ClaytonIndustries/QuickSave/wiki/Getting-Started)
-4. [QuickSaveRaw](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveRaw)
-5. [QuickSaveReader](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveReader)
-6. [QuickSaveWriter](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveWriter)
-7. [QuickSaveSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveSettings)
-8. [QuickSaveGlobalSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveGlobalSettings)
+- [Overview](https://github.com/ClaytonIndustries/QuickSave/wiki/Overview)
+- [Getting Started](https://github.com/ClaytonIndustries/QuickSave/wiki/Getting-Started)
+- [QuickSaveRaw](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveRaw)
+- [QuickSaveReader](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveReader)
+- [QuickSaveWriter](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveWriter)
+- [QuickSaveSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveSettings)
+- [QuickSaveGlobalSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveGlobalSettings)
 
 ## Questions & Issues
 
