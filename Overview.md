@@ -1,4 +1,4 @@
-> QuickSave is built on the concept of roots and keys
+QuickSave is built on the concept of roots and keys
 
 ## Roots
 
