@@ -98,3 +98,15 @@ var writer = QuickSaveReader.Create("Player", new QuickSaveSettings()
     CompressionMode = CompressionMode.Gzip
 });
 ```
+
+## Ignoring fields
+
+If you don't want to save all properties on an object you can add an ignore attribute to them
+
+``` C#
+public class MyClass
+{
+    [JsonIgnore]
+    public string Text { get; set; }
+}
+```
