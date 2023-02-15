@@ -8,6 +8,9 @@ This wiki covers detailed information about Quick Save and how to use it. The pl
 
 - [Overview](https://github.com/ClaytonIndustries/QuickSave/wiki/Overview)
 - [Getting Started](https://github.com/ClaytonIndustries/QuickSave/wiki/Getting-Started)
+
+## Api
+
 - [QuickSaveRaw](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveRaw)
 - [QuickSaveReader](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveReader)
 - [QuickSaveWriter](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveWriter)
