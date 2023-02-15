@@ -11,9 +11,9 @@ This wiki covers detailed information about Quick Save and how to use it. The pl
 
 ## Api
 
-- [QuickSaveRaw](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveRaw)
 - [QuickSaveReader](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveReader)
 - [QuickSaveWriter](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveWriter)
+- [QuickSaveRaw](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveRaw)
 - [QuickSaveSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveSettings)
 - [QuickSaveGlobalSettings](https://github.com/ClaytonIndustries/QuickSave/wiki/QuickSaveGlobalSettings)
 
