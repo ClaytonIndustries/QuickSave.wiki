@@ -64,11 +64,12 @@ reader.Read<int>("Points", r => points = r)
       .Read<string>("Name", r => name = r);
 ```
 
-### Use QuickSaveRaw to read files that contain text or binary content such as images
+### Use QuickSaveRaw to read or write files that contain text or binary content such as images, or Unity resources
 
 ``` C#
 QuickSaveRaw.LoadString("File.txt");
 QuickSaveRaw.LoadBytes("File.png");
+QuickSaveRaw.LoadResource<TextAsset>("Filename"); // Don't specify a file extension
 ```
 
 ## Encryption / Compression
